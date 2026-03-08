@@ -9,11 +9,13 @@ For example, I would love to test RL agents in this environment at some point, o
 This project will allow me and perhaps others to create and test these ideas in the future. 
 
 
+
 ## Video Demos
 
 [Link to the Video Demo of the game is here](https://www.loom.com/share/f66a8fff1e784821b5d9b951507c556f)
 
 [Long Form code overview of how I built the game](https://www.loom.com/share/dc2c65f2c545444990ffe553b49249f7)
+
 ---
 
 ## Project Overview
@@ -81,6 +83,9 @@ If you are unfamiliar with Texas Hold'em rules then you can refer to the [Texas 
 - Allow custom bet sizing
 - Add a GUI version
 - Test reinforcement learning agents in the environment
+
+## GITHUB LINK
+[Link to my GitHub for external users](https://github.com/jack-bell1)
 
 ## Project Structure
 
